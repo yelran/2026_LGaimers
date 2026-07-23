@@ -2,6 +2,7 @@
 
 
 > EXAONE-4.0-1.2B 모델을 대상으로 성능 손실 최소화 + 추론 속도 최적화를 목표로 한 LLM 경량화 해커톤
+> https://dacon.io/competitions/official/236673/overview/description
 
 
 <br>
