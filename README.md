@@ -136,3 +136,10 @@ submit.zip
     ├── tokenizer_config.json
     └── special_tokens_map.json
 ```
+
+
+## 부록
+[LGAimers 8th_ppt.pdf](https://github.com/user-attachments/files/32096235/LGAimers.8th_ppt.pdf)
+
+
+
