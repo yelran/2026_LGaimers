@@ -127,16 +127,8 @@
 
 <br>
 
-## 프로젝트 구조
-```
-submit.zip
-└── model/
-    ├── config.json
-    ├── model.safetensors
-    ├── tokenizer.json
-    ├── tokenizer_config.json
-    └── special_tokens_map.json
-```
+
+
 
 
 ## 부록
